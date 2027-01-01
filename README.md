@@ -1,3 +1,4 @@
+<img width="195" height="195" alt="котик реконстрактит" src="https://github.com/user-attachments/assets/519b7ba3-37d9-4158-8d4f-cfd74290ff73" />
 Переклад наразі не закінчено!
 
 - [ ] Текст (готово 229/3709 рядків)
