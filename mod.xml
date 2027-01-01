@@ -1,0 +1,14 @@
+<Mod
+	name="Український переклад"
+	description="Український переклад у розробці."
+	request_no_api_restrictions="0" 
+	is_translation="1"
+	translation_xml_path="mods/translation_ua/translation.xml"
+	translation_csv_path="mods/translation_ua/translation.csv"
+> 
+</Mod>
+
+<!-- 
+	'is_translation="1"' turns of normal mod functionality, 
+	but makes the mod display under Language in the Options menu. 
+-->
